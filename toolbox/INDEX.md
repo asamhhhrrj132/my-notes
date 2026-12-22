@@ -13,6 +13,10 @@
 | 2026-12-22 | [Hurl](tools/hurl/USAGE.md) | 用纯文本 .hurl 写 HTTP 请求+断言，一条命令当接口冒烟测试 | CLI / API 测试 | 低 | 已实测 v8.1.0，二进制入箱 `bin/hurl`（含 hurlfmt） |
 | 2026-12-22 | [xh](tools/xh/USAGE.md) | HTTPie 风格的现代命令行 HTTP 客户端，单文件二进制 | CLI / API 调试 | 低 | 已实测 v0.26.3，二进制入箱 `bin/xh` |
 | 2026-12-22 | [Schemathesis](tools/schemathesis/USAGE.md) | 按 OpenAPI 规范自动生成请求测接口 | CLI / API 自动化测试 | 中 | 已实测，uv tool run 临时安装即可用 |
+| 2026-12-22 | [jq](tools/jq/USAGE.md) | 命令行 JSON 处理器，切字段/过滤/格式化 | CLI / JSON 处理 | 低 | 已实测 v1.8.2，二进制入箱 `bin/jq` |
+| 2026-12-22 | [gron](tools/gron/USAGE.md) | 把嵌套 JSON 展平成可 grep 的赋值，快速找字段路径 | CLI / JSON 探索 | 低 | 已实测 v0.7.1，二进制入箱 `bin/gron` |
+| 2026-12-22 | [age](tools/age/USAGE.md) | 公钥加密 .env 等密钥文件，加密后放心进仓库 | CLI / 密钥与配置管理 | 低 | 已实测 v1.4.0，二进制入箱 `bin/age`、`bin/age-keygen` |
+| 2026-12-22 | [k6](tools/k6/USAGE.md) | 用 JS 写脚本的 API 负载测试工具 | CLI / 性能测试 | 中 | 已实测 v2.4.0；二进制 67MB 未入箱 |
 
 ## 本机已收纳可执行文件
 
@@ -23,6 +27,10 @@
 | `bin/hurl` | 8.1.0 (linux x86_64 gnu) | `c11a26fe3aab172aa10a5227a02fe01a6db9b5568b801f2fa9490e186ac8f729` |
 | `bin/hurlfmt` | 8.1.0 (linux x86_64 gnu) | `6ea523ab992a81f4b95e1decfa064c57e30e2e46ce2361ff638de514f2ac105c` |
 | `bin/xh` | 0.26.3 (linux x86_64 musl) | `188e67ca70b7b8e4d894803b5bd8b4e0fc2a1616d6c5527587454f1f67d86c08` |
+| `bin/jq` | 1.8.2 (linux amd64) | `b1c22172dd303f3be49e935aa56aa48a8b7a46e0bc838b4997d3bb451495870f` |
+| `bin/gron` | 0.7.1 (linux amd64) | `c41b8406a7de3e325c00404afeaf9324112e017cd3318aa32df4460ec48854a4` |
+| `bin/age` | 1.4.0 (linux amd64) | `6626cb0c408c915ed7a0142e07a372407b7026acc851ae9850bdfed17f5707af` |
+| `bin/age-keygen` | 1.4.0 (linux amd64) | `bcc001aa922dd062ebc8a83385abac101737e3cab7e7efc316097c374fabb7e3` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 

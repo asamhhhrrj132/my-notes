@@ -72,6 +72,54 @@
       "verification": "已实测（uv tool run 临时安装；对本地示例 OpenAPI 3.0 规范跑通并报出 ST101/ST204）",
       "localPath": null,
       "usageDoc": "tools/schemathesis/USAGE.md"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "oneLiner": "命令行 JSON 处理器，切字段/过滤/重排/格式化一条命令搞定",
+      "category": "CLI / JSON 处理",
+      "sourceUrl": "https://github.com/jqlang/jq",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v1.8.2，二进制入箱 bin/jq",
+      "localPath": "bin/jq",
+      "usageDoc": "tools/jq/USAGE.md"
+    },
+    {
+      "id": "gron",
+      "name": "gron",
+      "oneLiner": "把嵌套 JSON 展平成可 grep 的赋值语句，快速定位字段路径",
+      "category": "CLI / JSON 探索",
+      "sourceUrl": "https://github.com/tomnomnom/gron",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v0.7.1，二进制入箱 bin/gron",
+      "localPath": "bin/gron",
+      "usageDoc": "tools/gron/USAGE.md"
+    },
+    {
+      "id": "age",
+      "name": "age",
+      "oneLiner": "现代文件加密工具，用公钥加密 .env 等密钥文件，可放心进仓库",
+      "category": "CLI / 密钥与配置管理",
+      "sourceUrl": "https://github.com/FiloSottile/age",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v1.4.0：生成密钥→加密 .env→解密还原通过；二进制入箱 bin/age、bin/age-keygen",
+      "localPath": "bin/age",
+      "usageDoc": "tools/age/USAGE.md"
+    },
+    {
+      "id": "k6",
+      "name": "k6",
+      "oneLiner": "用 JavaScript 写脚本的 API 负载测试工具，输出 QPS 与延迟分位",
+      "category": "CLI / 性能测试",
+      "sourceUrl": "https://github.com/grafana/k6",
+      "dateAdded": "2026-12-22",
+      "difficulty": "中",
+      "verification": "已实测 v2.4.0（本地接口压测跑通）；二进制 67MB 未入箱，按文档下载",
+      "localPath": null,
+      "usageDoc": "tools/k6/USAGE.md"
     }
   ],
   "services": {
