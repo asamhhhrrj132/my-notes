@@ -10,6 +10,9 @@
 | 2026-12-22 | [uv](tools/uv/USAGE.md) | 单文件 Python 包/项目管理器，顶替 pip+venv+pyenv+pipx | CLI / Python 开发 | 低 | 已实测 v0.14.0，二进制入箱 `bin/uv` |
 | 2026-12-22 | [MarkItDown](tools/markitdown/USAGE.md) | 微软开源：PDF/Word/Excel/PPT/HTML/CSV 一键转 Markdown | 文档处理 / Python 库 | 低 | 已实测 v0.1.10（需装 extras） |
 | 2026-12-22 | [ripgrep (rg)](tools/ripgrep/USAGE.md) | 超快递归代码搜索，单静态二进制，默认尊重 .gitignore | CLI / 搜索 | 低 | 已实测 v16.0.0，二进制入箱 `bin/rg` |
+| 2026-12-22 | [Hurl](tools/hurl/USAGE.md) | 用纯文本 .hurl 写 HTTP 请求+断言，一条命令当接口冒烟测试 | CLI / API 测试 | 低 | 已实测 v8.1.0，二进制入箱 `bin/hurl`（含 hurlfmt） |
+| 2026-12-22 | [xh](tools/xh/USAGE.md) | HTTPie 风格的现代命令行 HTTP 客户端，单文件二进制 | CLI / API 调试 | 低 | 已实测 v0.26.3，二进制入箱 `bin/xh` |
+| 2026-12-22 | [Schemathesis](tools/schemathesis/USAGE.md) | 按 OpenAPI 规范自动生成请求测接口 | CLI / API 自动化测试 | 中 | 已实测，uv tool run 临时安装即可用 |
 
 ## 本机已收纳可执行文件
 
@@ -17,6 +20,11 @@
 | --- | --- | --- |
 | `bin/uv` | 0.14.0 (linux x86_64) | `5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9` |
 | `bin/rg` | 16.0.0 (linux x86_64 musl) | `54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0` |
+| `bin/hurl` | 8.1.0 (linux x86_64 gnu) | `c11a26fe3aab172aa10a5227a02fe01a6db9b5568b801f2fa9490e186ac8f729` |
+| `bin/hurlfmt` | 8.1.0 (linux x86_64 gnu) | `6ea523ab992a81f4b95e1decfa064c57e30e2e46ce2361ff638de514f2ac105c` |
+| `bin/xh` | 0.26.3 (linux x86_64 musl) | `188e67ca70b7b8e4d894803b5bd8b4e0fc2a1616d6c5527587454f1f67d86c08` |
+
+校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 
 用法：`export PATH="/data/workspace/bots/2/2026-12-22/tools/bin:$PATH"` 后直接 `uv --version` / `rg --version`。
 

@@ -36,6 +36,42 @@
       "verification": "已实测 v16.0.0（Linux x86_64 musl 静态版，sha256 校验通过，搜索测试通过）",
       "localPath": "bin/rg",
       "usageDoc": "tools/ripgrep/USAGE.md"
+    },
+    {
+      "id": "hurl",
+      "name": "Hurl",
+      "oneLiner": "用纯文本 .hurl 文件写 HTTP 请求 + 断言，一条 hurl --test 当接口冒烟测试跑",
+      "category": "CLI / API 测试",
+      "sourceUrl": "https://github.com/Orange-OpenSource/hurl",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v8.1.0（Linux x86_64，官方 sha256 校验通过；本地 HTTP GET + jsonpath 断言跑通）",
+      "localPath": "bin/hurl",
+      "usageDoc": "tools/hurl/USAGE.md"
+    },
+    {
+      "id": "xh",
+      "name": "xh",
+      "oneLiner": "HTTPie 风格的现代命令行 HTTP 客户端，Rust 单文件二进制，JSON 自动格式化",
+      "category": "CLI / API 调试",
+      "sourceUrl": "https://github.com/ducaale/xh",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v0.26.3（Linux x86_64 musl 静态版；本地 HTTP GET 请求返回正常）",
+      "localPath": "bin/xh",
+      "usageDoc": "tools/xh/USAGE.md"
+    },
+    {
+      "id": "schemathesis",
+      "name": "Schemathesis",
+      "oneLiner": "给一份 OpenAPI 规范，自动生成请求测接口，检查 500 与不符规范的返回",
+      "category": "CLI / API 自动化测试",
+      "sourceUrl": "https://github.com/schemathesis/schemathesis",
+      "dateAdded": "2026-12-22",
+      "difficulty": "中",
+      "verification": "已实测（uv tool run 临时安装；对本地示例 OpenAPI 3.0 规范跑通并报出 ST101/ST204）",
+      "localPath": null,
+      "usageDoc": "tools/schemathesis/USAGE.md"
     }
   ],
   "services": {
