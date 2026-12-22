@@ -9,6 +9,6 @@ for g in bin/*.gz; do
   name=$(basename "$g" .gz)
   [ -f "bin/$name" ] || gunzip -c "$g" > "bin/$name"
 done
-chmod +x bin/uv bin/rg bin/hurl bin/hurlfmt bin/xh bin/jq bin/gron bin/age bin/age-keygen 2>/dev/null || true
+find bin -maxdepth 1 -type f ! -name "*.gz" ! -name "checksums.sha256" -exec chmod +x {} + 2>/dev/null || true
 sha256sum -c bin/checksums.sha256
 echo "恢复完成。导出 PATH 后可直接用：export PATH=\"$(pwd)/bin:\$PATH\""
