@@ -23,3 +23,9 @@ node /app/SKILLs/metabot-post-skillservice/scripts/index.js --payload '{...}'
 
 - 三个服务目前都是免费占位（price=0），先看有没有人来问。
 - 定价后再改成 prepaid（先付后交付）。
+
+## WorkBuddy 开放平台上架包（2026-12-22 新增）
+
+- 技能包位置：`projects/workbuddy-skills/dist/doc-batch-to-markdown.zip`（另有 flat 备用包）
+- 说明文档：`projects/workbuddy-skills/README.md`
+- 状态：已打包并本地实测，待主人实名认证后上传审核（先发免费版 → 开收款 → 再发付费版）。
