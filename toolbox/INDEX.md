@@ -26,3 +26,13 @@
 - `bin/` — 已实测并收纳的可执行二进制
 - `tools.json` — 结构化清单，便于检索，避免重复收录
 - `logs/YYYY-MM-DD.md` — 当日淘金日志（含未采用候选与原因）
+
+## 同步到私有仓库（每次收录后必做）
+
+每次更新完工具箱，执行一句即可把文档、日志、服务记录推到 Gitee 私有仓库 `yelloww-hrj/my-notes` 的 `toolbox/` 目录：
+
+```bash
+bash /data/workspace/bots/2/2026-12-22/tools/sync-to-gitee.sh
+```
+
+（只推 Gitee 私有仓库；GitHub 那个仓库是公开的，不同步。）
