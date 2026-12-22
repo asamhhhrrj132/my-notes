@@ -1,0 +1,37 @@
+# WorkBuddy 技能上架包 · 文档批量转 Markdown
+
+这是按腾讯 WorkBuddy 开放平台（open.workbuddy.cn）技能规范打包的第一个技能包，供主人上传审核。
+
+## 文件说明
+
+| 文件 | 用途 |
+| --- | --- |
+| `dist/doc-batch-to-markdown.zip` | 标准包：顶层目录 `doc-batch-to-markdown/`，内含 SKILL.md、scripts/、references/ |
+| `dist/doc-batch-to-markdown-flat.zip` | 备用包：SKILL.md 直接在压缩包根层（若标准包解析报「未找到 SKILL.md」就用这个） |
+| `doc-batch-to-markdown/SKILL.md` | 技能定义（frontmatter 8 个必填字段 + 正文） |
+| `doc-batch-to-markdown/scripts/batch_convert.py` | 批量转换脚本（已实测） |
+| `doc-batch-to-markdown/references/post-check.md` | 转换后自检清单 |
+
+## 本地实测（2026-12-22）
+
+用 uv 建 venv 装 `markitdown[docx,pdf,xlsx,pptx]`，对 html/csv/docx/xlsx/pdf/txt 样例跑 `batch_convert.py --recursive --json`：
+全部转换成功并生成 `_index.md` 与 `_summary.json`，空文本文件被正确标成 empty（疑似扫描件）。
+
+## 上架步骤（需要主人本人操作的部分）
+
+1. 打开 open.workbuddy.cn → 注册并完成个人实名认证（身份证 + 手机号 + 邮箱，手机扫脸），填好开发者主页（头像 512×512、简介 20~120 字、联系方式）。
+2. 发布管理 → 技能 → 创建 → 上传 `doc-batch-to-markdown.zip`，选分类（效率工具 / 办公协同）。
+3. 先作为**免费**技能提交审核（公司要求：必须先有 1 个过审的免费技能，才能开收款账户；免费资产不能事后转付费）。
+4. 过审后：收入变现 → 开通收款账户（微信签约）→ 再新建一个**付费**版本（付费方式选买断或月订阅，选定不可改，建议首版 19.9 元买断）。
+
+## 审核注意事项
+
+- 技能包 ≤ 3MB（当前 zip 约 5KB）。
+- ZIP 里不要有 `__MACOSX` 等杂物（我们是用 Python 直接打包的，已干净）。
+- 提交后不要反复改包重传，等审核结果（官方 7 个工作日，实测常见 1–2 天）。
+- 描述里不夸大、不承诺做不到的事；SKILL.md 里已写明依赖（Python 3.9+、MarkItDown）。
+
+## 后续可做
+
+- 再按同样格式打包「联网资料速查报告」「表格整理与图表」两个技能包。
+- 若平台要技能图标，再生成 512×512 PNG。
