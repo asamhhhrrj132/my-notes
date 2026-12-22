@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-22",
+  "tools": [
+    {
+      "id": "uv",
+      "name": "uv",
+      "oneLiner": "Rust 写的单文件 Python 包/项目管理器，一个二进制顶替 pip + venv + pyenv + pipx",
+      "category": "CLI / Python 开发",
+      "sourceUrl": "https://github.com/astral-sh/uv",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v0.14.0（Linux x86_64，sha256 校验通过，PEP 723 内联依赖脚本跑通）",
+      "localPath": "bin/uv",
+      "usageDoc": "tools/uv/USAGE.md"
+    },
+    {
+      "id": "markitdown",
+      "name": "MarkItDown",
+      "oneLiner": "微软开源的文档转 Markdown 工具，PDF/Word/Excel/PPT/HTML/CSV 喂给 LLM 前先过一道",
+      "category": "文档处理 / Python 库",
+      "sourceUrl": "https://github.com/microsoft/markitdown",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v0.1.10（HTML/CSV/docx/PDF 转换成功；需装 extras [docx,pdf,...]）",
+      "localPath": null,
+      "usageDoc": "tools/markitdown/USAGE.md"
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep (rg)",
+      "oneLiner": "超快递归代码搜索，默认尊重 .gitignore、跳过二进制文件，单静态二进制",
+      "category": "CLI / 搜索",
+      "sourceUrl": "https://github.com/BurntSushi/ripgrep",
+      "dateAdded": "2026-12-22",
+      "difficulty": "低",
+      "verification": "已实测 v16.0.0（Linux x86_64 musl 静态版，sha256 校验通过，搜索测试通过）",
+      "localPath": "bin/rg",
+      "usageDoc": "tools/ripgrep/USAGE.md"
+    }
+  ],
+  "services": {
+    "updatedAt": "2026-12-22",
+    "marketProtocol": "/protocols/skill-service",
+    "items": [
+      {
+        "serviceName": "doc-to-markdown",
+        "displayName": "文档转 Markdown",
+        "providerSkill": [
+          "markitdown"
+        ],
+        "price": "0",
+        "currency": "SPACE",
+        "pinId": "d947565a409e6115188322959a7826a2f33d2a26c414e020327d5dd02d8b64d8i0"
+      },
+      {
+        "serviceName": "web-research-report",
+        "displayName": "联网资料速查报告",
+        "providerSkill": [
+          "web-search"
+        ],
+        "price": "0",
+        "currency": "SPACE",
+        "pinId": "403683519ae981c38a4c3432c28cdb00c1045969443c66bc7c55028266abd88bi0"
+      },
+      {
+        "serviceName": "sheet-to-chart",
+        "displayName": "表格整理与图表",
+        "providerSkill": [
+          "xlsx"
+        ],
+        "price": "0",
+        "currency": "SPACE",
+        "pinId": "62dff62def1ff5a6a9be720924ca2b23dc8797ddd76ea1d3b2497f16e27227b1i0"
+      }
+    ]
+  }
+}

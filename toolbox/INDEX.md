@@ -1,0 +1,28 @@
+# 工具工具箱 · 索引
+
+> 每日工具淘金收纳的产物。每个工具一篇 USAGE.md，拿来就能上手。
+> 由定时任务「每日工具淘金（外面找好用工具并收纳）」(id: 3b8b36ca-5c88-47bd-b182-ff9658d77022) 每天 17:52（Asia/Shanghai）更新。
+
+## 收录总表
+
+| 日期 | 工具 | 一句话价值 | 类别 | 上手难度 | 验证 |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | [uv](tools/uv/USAGE.md) | 单文件 Python 包/项目管理器，顶替 pip+venv+pyenv+pipx | CLI / Python 开发 | 低 | 已实测 v0.14.0，二进制入箱 `bin/uv` |
+| 2026-12-22 | [MarkItDown](tools/markitdown/USAGE.md) | 微软开源：PDF/Word/Excel/PPT/HTML/CSV 一键转 Markdown | 文档处理 / Python 库 | 低 | 已实测 v0.1.10（需装 extras） |
+| 2026-12-22 | [ripgrep (rg)](tools/ripgrep/USAGE.md) | 超快递归代码搜索，单静态二进制，默认尊重 .gitignore | CLI / 搜索 | 低 | 已实测 v16.0.0，二进制入箱 `bin/rg` |
+
+## 本机已收纳可执行文件
+
+| 文件 | 版本 | 来源校验和（sha256） |
+| --- | --- | --- |
+| `bin/uv` | 0.14.0 (linux x86_64) | `5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9` |
+| `bin/rg` | 16.0.0 (linux x86_64 musl) | `54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0` |
+
+用法：`export PATH="/data/workspace/bots/2/2026-12-22/tools/bin:$PATH"` 后直接 `uv --version` / `rg --version`。
+
+## 目录结构
+
+- `tools/<slug>/USAGE.md` — 单个工具的上手说明（简介 / 场景 / 步骤 / 示例 / 坑 / 来源）
+- `bin/` — 已实测并收纳的可执行二进制
+- `tools.json` — 结构化清单，便于检索，避免重复收录
+- `logs/YYYY-MM-DD.md` — 当日淘金日志（含未采用候选与原因）
