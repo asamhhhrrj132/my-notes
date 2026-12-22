@@ -6,7 +6,7 @@
 ## 如果本机数据没了，怎么恢复
 
 1. 从本仓库（Gitee 私有）clone 下来。
-2. `cd toolbox && bash recover.sh` — 解压 uv / rg 二进制并校验 sha256。
+2. `cd toolbox && bash recover.sh` — 解压 uv / rg 二进制并校验 sha256（与仓库里二进制一致即通过）。
 3. `export PATH="$(pwd)/bin:$PATH"`，`uv --version`、`rg --version` 应能跑。
 4. MarkItDown 用 `uv venv && uv pip install 'markitdown[docx,pdf,xlsx,pptx]'` 重装即可（方法见 tools/markitdown/USAGE.md）。
 
