@@ -21,6 +21,10 @@
 | 2026-12-23 | [fd](tools/fd/USAGE.md) | 比 find 顺手很多的文件查找，默认尊重 .gitignore | CLI / 文件查找 | 低 | 已实测 v10.5.2，二进制入箱 `bin/fd` |
 | 2026-12-23 | [hyperfine](tools/hyperfine/USAGE.md) | 命令行性能基准测试，自动预热多次采样 | CLI / 性能基准 | 低 | 已实测 v2.0.0，二进制入箱 `bin/hyperfine` |
 | 2026-12-23 | [trafilatura](tools/trafilatura/USAGE.md) | 网页正文提取，去掉导航广告只留正文 | Python 库 / 网页正文抽取 | 低 | 已实测 v2.4.0，uv 临时 venv 可用 |
+| 2026-12-23 | [DuckDB CLI](tools/duckdb/USAGE.md) | 用 SQL 直接查 CSV/JSON/Parquet，不用建库 | CLI / 数据分析（SQL） | 低 | 已实测 v2.0.1，二进制入箱 `bin/duckdb`（78MB） |
+| 2026-12-23 | [Miller (mlr)](tools/miller/USAGE.md) | CSV/JSON/TSV 的瑞士军刀，统计过滤格式转换 | CLI / 表格数据处理 | 低 | 已实测 v6.25.0，二进制入箱 `bin/mlr` |
+| 2026-12-23 | [ShellCheck](tools/shellcheck/USAGE.md) | 静态分析 shell 脚本，运行前挑错并给改法 | CLI / 脚本质量 | 低 | 已实测 v0.12.0，二进制入箱 `bin/shellcheck` |
+| 2026-12-23 | [sd](tools/sd/USAGE.md) | 直观的文本查找替换，sed 替代品 | CLI / 文本处理 | 低 | 已实测 v1.1.0，二进制入箱 `bin/sd` |
 
 ## 本机已收纳可执行文件
 
@@ -38,6 +42,10 @@
 | `bin/yq` | 4.55.1 (linux amd64) | `6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9` |
 | `bin/fd` | 10.5.2 (linux x86_64 gnu) | `072e10f9607ecb14abaad60e7f2947b8a87f876aedf4da999919e3960cd03865` |
 | `bin/hyperfine` | 2.0.0 (linux x86_64 gnu) | `2f71a901d3f324c0f15b0fa726849f66db2a4931741bd6a5fcb3219fdf9f56dd` |
+| `bin/duckdb` | 2.0.1 (linux amd64) | `47d96c334a04beb3b6b9d6571eb49b97af9f6ab2d4f96d4d8eb9a3f406962117` |
+| `bin/mlr` | 6.25.0 (linux amd64) | `75a8c12c035d869ee0450e0e5571eabe5a41392144fd24beb977c4f9f24a91e0` |
+| `bin/shellcheck` | 0.12.0 (linux x86_64) | `2e1c33d3178d2638978618a20bdb9d0dc099899d2570d91a6f5cc37224aece46` |
+| `bin/sd` | 1.1.0 (linux x86_64 musl) | `302e73682783eeeaee5d8be154d1bb9eb855f562f1537f3a77cfe58d2838a29e` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 
