@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "tools": [
     {
       "id": "uv",
@@ -120,6 +120,54 @@
       "verification": "已实测 v2.4.0（本地接口压测跑通）；二进制 67MB 未入箱，按文档下载",
       "localPath": null,
       "usageDoc": "tools/k6/USAGE.md"
+    },
+    {
+      "id": "yq",
+      "name": "yq",
+      "oneLiner": "命令行 YAML/JSON/XML 处理器，jq 的多格式兄弟",
+      "category": "CLI / 配置与数据",
+      "sourceUrl": "https://github.com/mikefarah/yq",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v4.55.1，二进制入箱 bin/yq",
+      "localPath": "bin/yq",
+      "usageDoc": "tools/yq/USAGE.md"
+    },
+    {
+      "id": "fd",
+      "name": "fd",
+      "oneLiner": "比 find 顺手很多的文件查找，默认尊重 .gitignore、彩色输出",
+      "category": "CLI / 文件查找",
+      "sourceUrl": "https://github.com/sharkdp/fd",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v10.5.2，二进制入箱 bin/fd",
+      "localPath": "bin/fd",
+      "usageDoc": "tools/fd/USAGE.md"
+    },
+    {
+      "id": "hyperfine",
+      "name": "hyperfine",
+      "oneLiner": "给命令行程序做性能基准测试，自动预热与多次采样",
+      "category": "CLI / 性能基准",
+      "sourceUrl": "https://github.com/sharkdp/hyperfine",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v2.0.0，二进制入箱 bin/hyperfine",
+      "localPath": "bin/hyperfine",
+      "usageDoc": "tools/hyperfine/USAGE.md"
+    },
+    {
+      "id": "trafilatura",
+      "name": "trafilatura",
+      "oneLiner": "网页正文提取：给 HTML 抽干净正文/标题，去掉导航和广告",
+      "category": "Python 库 / 网页正文抽取",
+      "sourceUrl": "https://github.com/adbar/trafilatura",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v2.4.0（uv 临时 venv，样例 HTML 成功提取正文）",
+      "localPath": null,
+      "usageDoc": "tools/trafilatura/USAGE.md"
     }
   ],
   "services": {

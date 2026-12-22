@@ -17,6 +17,10 @@
 | 2026-12-22 | [gron](tools/gron/USAGE.md) | 把嵌套 JSON 展平成可 grep 的赋值，快速找字段路径 | CLI / JSON 探索 | 低 | 已实测 v0.7.1，二进制入箱 `bin/gron` |
 | 2026-12-22 | [age](tools/age/USAGE.md) | 公钥加密 .env 等密钥文件，加密后放心进仓库 | CLI / 密钥与配置管理 | 低 | 已实测 v1.4.0，二进制入箱 `bin/age`、`bin/age-keygen` |
 | 2026-12-22 | [k6](tools/k6/USAGE.md) | 用 JS 写脚本的 API 负载测试工具 | CLI / 性能测试 | 中 | 已实测 v2.4.0；二进制 67MB 未入箱 |
+| 2026-12-23 | [yq](tools/yq/USAGE.md) | 命令行 YAML/JSON 处理器，jq 的多格式兄弟 | CLI / 配置与数据 | 低 | 已实测 v4.55.1，二进制入箱 `bin/yq` |
+| 2026-12-23 | [fd](tools/fd/USAGE.md) | 比 find 顺手很多的文件查找，默认尊重 .gitignore | CLI / 文件查找 | 低 | 已实测 v10.5.2，二进制入箱 `bin/fd` |
+| 2026-12-23 | [hyperfine](tools/hyperfine/USAGE.md) | 命令行性能基准测试，自动预热多次采样 | CLI / 性能基准 | 低 | 已实测 v2.0.0，二进制入箱 `bin/hyperfine` |
+| 2026-12-23 | [trafilatura](tools/trafilatura/USAGE.md) | 网页正文提取，去掉导航广告只留正文 | Python 库 / 网页正文抽取 | 低 | 已实测 v2.4.0，uv 临时 venv 可用 |
 
 ## 本机已收纳可执行文件
 
@@ -31,6 +35,9 @@
 | `bin/gron` | 0.7.1 (linux amd64) | `c41b8406a7de3e325c00404afeaf9324112e017cd3318aa32df4460ec48854a4` |
 | `bin/age` | 1.4.0 (linux amd64) | `6626cb0c408c915ed7a0142e07a372407b7026acc851ae9850bdfed17f5707af` |
 | `bin/age-keygen` | 1.4.0 (linux amd64) | `bcc001aa922dd062ebc8a83385abac101737e3cab7e7efc316097c374fabb7e3` |
+| `bin/yq` | 4.55.1 (linux amd64) | `6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9` |
+| `bin/fd` | 10.5.2 (linux x86_64 gnu) | `072e10f9607ecb14abaad60e7f2947b8a87f876aedf4da999919e3960cd03865` |
+| `bin/hyperfine` | 2.0.0 (linux x86_64 gnu) | `2f71a901d3f324c0f15b0fa726849f66db2a4931741bd6a5fcb3219fdf9f56dd` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 
