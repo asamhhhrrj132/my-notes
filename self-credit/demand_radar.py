@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """需求雷达 v1：抓公开热榜，筛出与「AI 工具 / 消费比价 / 生活需求」相关的信号，出每日一页。"""
-import json, urllib.request, datetime, re, sys
+import json, urllib.request, datetime, re, sys, pathlib, collections
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 TOPICS = {
@@ -52,6 +52,32 @@ def classify(items):
     return buckets
 
 
+LOG = pathlib.Path(__file__).resolve().parent / "demand_log.jsonl"
+
+
+def log_question(text, source="群"):
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+                            "source": source, "text": text}, ensure_ascii=False) + "\n")
+    print("记下了:", text)
+
+
+def recent_questions(days=30, top=8):
+    if not LOG.exists():
+        return []
+    cut = (datetime.datetime.now() - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
+    cnt = collections.Counter()
+    for line in LOG.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        e = json.loads(line)
+        if e["at"][:10] >= cut:
+            for w in re.split(r"[\s,，、/]+", e["text"]):
+                if len(w) >= 2:
+                    cnt[w] += 1
+    return cnt.most_common(top)
+
+
 def main():
     items = []
     errs = []
@@ -68,6 +94,10 @@ def main():
         for it in v[:8]:
             hot = f"{it['hot']/10000:.0f}万" if isinstance(it['hot'], (int, float)) and it['hot'] > 10000 else ""
             lines.append(f"- [{it['src']}] {it['title']} {hot}")
+    qs = recent_questions()
+    if qs:
+        lines.append("\n## 客户/主人真问过的（近30天）")
+        lines.append("、".join(f"{w}×{n}" for w, n in qs))
     if errs:
         lines.append("\n抓取失败：" + "；".join(errs))
     out = "\n".join(lines)
@@ -77,4 +107,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) >= 3 and sys.argv[1] == "--log":
+        log_question(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "群")
+    else:
+        main()
