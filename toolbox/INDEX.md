@@ -4,6 +4,7 @@
 > 由定时任务「每日工具淘金（外面找好用工具并收纳）」(id: 3b8b36ca-5c88-47bd-b182-ff9658d77022) 每天 17:52（Asia/Shanghai）更新。
 > 2026-12-23 群任务「团队工具箱补新」补收 5 个团队协作向工具：croc / git-bug / MkDocs Material / pre-commit / SOPS。
 > 2026-12-23 群任务「补充交易量化类工具」补收 5 个量化交易方向工具：ccxt / yfinance / TA-Lib / backtesting.py / PyPortfolioOpt（均为 Python 库，走 uv 现装，不入 `bin/`）。
+> 2026-12-23 每日工具淘金（fire #2）收 3 个：fzf / auto-editor / RapidOCR。
 
 ## 收录总表
 
@@ -37,6 +38,9 @@
 | 2026-12-23 | [TA-Lib](tools/ta-lib/USAGE.md) | 经典技术指标库：RSI/MACD/ATR 等 150+ 指标，wheel 免编译 | Python 库 / 技术指标 | 低 | 已实测 v0.8.4：RSI14=41.80 / MACD hist=927.02 / ATR14=2895.1 |
 | 2026-12-23 | [backtesting.py](tools/backtesting-py/USAGE.md) | 轻量策略回测：写 Strategy 子类，run() 出收益/回撤/胜率/Sharpe | Python 库 / 策略回测 | 中 | 已实测 v0.6.6：BTC 1000 日 SMA20/50 +30.93% vs 持有 -29.37%，11 笔；币圈需 `FractionalBacktest` |
 | 2026-12-23 | [PyPortfolioOpt](tools/pyportfolioopt/USAGE.md) | 组合优化与风险管理：max_sharpe / min_volatility / HRP 权重 | Python 库 / 组合与风险管理 | 中 | 已实测 v1.6.0：4 只美股 max_sharpe Sharpe 1.005，min_vol / HRP 通过 |
+| 2026-12-23 | [fzf](tools/fzf/USAGE.md) | 终端交互式模糊查找器，给任何列表套上即时过滤 TUI | CLI / 交互式查找 | 低 | 已实测 v0.76.0，二进制入箱 `bin/fzf` |
+| 2026-12-23 | [auto-editor](tools/auto-editor/USAGE.md) | 自动剪掉视频/音频里的静音段，纯本地免 Key（需 ffmpeg） | CLI / 音视频处理 | 中 | 已实测 v23.32.1：15s→10.4s；新版需 GLIBC 2.38，用纯 Python 旧版 |
+| 2026-12-23 | [RapidOCR](tools/rapidocr/USAGE.md) | 离线中英文 OCR，纯 pip 安装，不用装 tesseract | Python 库 / OCR 文字识别 | 低 | 已实测 v1.4.4：中英文识别 0.999 / 0.971 |
 
 ## 本机已收纳可执行文件
 
@@ -61,6 +65,7 @@
 | `bin/croc` | 11.7.5 (linux x86_64) | `08ec10ee91f7b5687af598bfc8b0cbeffd838bc11b329631a53a6f8fe3b0c02b` |
 | `bin/git-bug` | 0.12.0 (linux amd64) | `ff243821d70445df0bbbcd77d99ef65108fc3d632659a95e79c640ac0db57994` |
 | `bin/sops` | 3.13.3 (linux amd64) | `e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b` |
+| `bin/fzf` | 0.76.0 (linux amd64) | `830645a0ca3a0fe445f3dd2aa9661be1e68e7e213622ba24d41915c52716978b` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 

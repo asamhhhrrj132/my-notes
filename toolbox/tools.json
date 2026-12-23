@@ -336,6 +336,42 @@
       "verification": "已实测 v1.6.0（yfinance 4 只美股 1 年：max_sharpe AAPL 0.803/AMZN 0.197，Sharpe 1.005；min_vol/HRP 通过）",
       "localPath": null,
       "usageDoc": "tools/pyportfolioopt/USAGE.md"
+    },
+    {
+      "id": "fzf",
+      "name": "fzf",
+      "oneLiner": "终端交互式模糊查找器：给任何列表套上即时过滤 TUI，也支持 --filter 非交互脚本用法",
+      "category": "CLI / 交互式查找",
+      "sourceUrl": "https://github.com/junegunn/fzf",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v0.76.0（linux_amd64，sha256 校验通过，--filter 过滤模式通过）",
+      "localPath": "bin/fzf",
+      "usageDoc": "tools/fzf/USAGE.md"
+    },
+    {
+      "id": "auto-editor",
+      "name": "auto-editor",
+      "oneLiner": "自动剪掉视频/音频里的静音段，零 API Key 纯本地（需 ffmpeg）",
+      "category": "CLI / 音视频处理",
+      "sourceUrl": "https://github.com/WyattBlue/auto-editor",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v23.32.1：15s 有声-静音-有声 MP4 → 10.4s；新版需 GLIBC 2.38 改用纯 Python 旧版（numpy<2 + --no-deps）",
+      "localPath": null,
+      "usageDoc": "tools/auto-editor/USAGE.md"
+    },
+    {
+      "id": "rapidocr",
+      "name": "RapidOCR",
+      "oneLiner": "离线中英文 OCR，纯 pip 安装（onnxruntime 版），不用装 tesseract",
+      "category": "Python 库 / OCR 文字识别",
+      "sourceUrl": "https://github.com/RapidAI/RapidOCR",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v1.4.4：中英文测试图识别「每日工具淘金2026」0.999 / 「RapidOCR works offline」0.971，CLI 与 Python API 均通",
+      "localPath": null,
+      "usageDoc": "tools/rapidocr/USAGE.md"
     }
   ],
   "services": {
