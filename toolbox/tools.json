@@ -412,7 +412,7 @@
     {
       "id": "restic",
       "name": "restic",
-      "oneLiner": "加密去重的增量备份：init→backup→check→restore→forget，支持本地目录与 20+ 远程后端",
+      "oneLiner": "加密去重的增量备份：init→backup→check→restore→forget，支持本地目录与 SFTP/S3/B2 等远程后端",
       "category": "CLI / 备份与恢复",
       "sourceUrl": "https://github.com/restic/restic",
       "dateAdded": "2026-12-23",
