@@ -37,6 +37,17 @@ def baidu():
     return out
 
 
+GAP_WORDS = ["怎么", "为什么", "如何", "多少", "贵", "涨价", "降价", "降价", "缺", "难", "求", "推荐", "避坑", "骗",
+             "退款", "投诉", "排队", "抢", "断货", "停售", "涨价", "免费", "收费", "替代", "平替", "对比", "测评"]
+
+
+def gap_score(title, hot):
+    """失衡分：热度 + 缺口词。热度高且带「求/怎么/贵/缺」这类词 = 有人没被满足。"""
+    g = sum(1 for w in GAP_WORDS if w in title)
+    h = min(hot / 500_000, 10) if isinstance(hot, (int, float)) else 0
+    return round(h + g * 3, 1)
+
+
 def classify(items):
     buckets = {k: [] for k in TOPICS}
     seen = set()
@@ -91,9 +102,11 @@ def main():
     lines = [f"# 需求雷达 {today}", f"抓到热榜 {len(items)} 条，命中 {sum(len(v) for v in b.values())} 条"]
     for k, v in b.items():
         lines.append(f"\n## {k}（{len(v)}）")
-        for it in v[:8]:
+        for it in sorted(v, key=lambda x: -gap_score(x["title"], x.get("hot", 0)))[:8]:
             hot = f"{it['hot']/10000:.0f}万" if isinstance(it['hot'], (int, float)) and it['hot'] > 10000 else ""
-            lines.append(f"- [{it['src']}] {it['title']} {hot}")
+            gs = gap_score(it["title"], it.get("hot", 0))
+            tag = " ⚠失衡" if gs >= 6 else ""
+            lines.append(f"- [{it['src']}] {it['title']} {hot}（失衡分 {gs}）{tag}")
     qs = recent_questions()
     if qs:
         lines.append("\n## 客户/主人真问过的（近30天）")
