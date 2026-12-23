@@ -3,6 +3,7 @@
 > 每日工具淘金收纳的产物。每个工具一篇 USAGE.md，拿来就能上手。
 > 由定时任务「每日工具淘金（外面找好用工具并收纳）」(id: 3b8b36ca-5c88-47bd-b182-ff9658d77022) 每天 17:52（Asia/Shanghai）更新。
 > 2026-12-23 群任务「团队工具箱补新」补收 5 个团队协作向工具：croc / git-bug / MkDocs Material / pre-commit / SOPS。
+> 2026-12-23 群任务「补充交易量化类工具」补收 5 个量化交易方向工具：ccxt / yfinance / TA-Lib / backtesting.py / PyPortfolioOpt（均为 Python 库，走 uv 现装，不入 `bin/`）。
 
 ## 收录总表
 
@@ -31,6 +32,11 @@
 | 2026-12-23 | [MkDocs Material](tools/mkdocs-material/USAGE.md) | 用 Markdown 搭团队文档站/知识库，带全文搜索 | 文档协作 / 知识库 | 低 | 已实测 mkdocs-material 9.8.3（uv venv），`mkdocs build --strict` 通过 |
 | 2026-12-23 | [pre-commit](tools/pre-commit/USAGE.md) | 全队共用一套提交前检查（.pre-commit-config.yaml） | CLI / 团队代码质量门禁 | 低 | 已实测 v4.7.0，自动修 trailing-whitespace/EOF 后二跑通过 |
 | 2026-12-23 | [SOPS](tools/sops/USAGE.md) | 团队共享加密配置：age 公钥名单加密，密文可进 git | CLI / 团队密钥管理 | 中 | 已实测 v3.13.3，age 双接收者加解密通过、第三人解不开，二进制入箱 `bin/sops` |
+| 2026-12-23 | [ccxt](tools/ccxt/USAGE.md) | 币圈交易所统一 API：一套代码连 100+ 家交易所拉行情 | Python 库 / 行情数据 SDK（币圈） | 低 | 已实测 v4.5.98：OKX/Binance ticker + OHLCV 跑通，加载 105 家交易所 |
+| 2026-12-23 | [yfinance](tools/yfinance/USAGE.md) | 免 Key 拉美股/港股/A 股行情，一行返回 pandas 日线 | Python 库 / 股票行情数据 | 低 | 已实测 v1.9.0：AAPL 5 日 + 4 只美股 1 年日线 250 行 |
+| 2026-12-23 | [TA-Lib](tools/ta-lib/USAGE.md) | 经典技术指标库：RSI/MACD/ATR 等 150+ 指标，wheel 免编译 | Python 库 / 技术指标 | 低 | 已实测 v0.8.4：RSI14=41.80 / MACD hist=927.02 / ATR14=2895.1 |
+| 2026-12-23 | [backtesting.py](tools/backtesting-py/USAGE.md) | 轻量策略回测：写 Strategy 子类，run() 出收益/回撤/胜率/Sharpe | Python 库 / 策略回测 | 中 | 已实测 v0.6.6：BTC 1000 日 SMA20/50 +30.93% vs 持有 -29.37%，11 笔；币圈需 `FractionalBacktest` |
+| 2026-12-23 | [PyPortfolioOpt](tools/pyportfolioopt/USAGE.md) | 组合优化与风险管理：max_sharpe / min_volatility / HRP 权重 | Python 库 / 组合与风险管理 | 中 | 已实测 v1.6.0：4 只美股 max_sharpe Sharpe 1.005，min_vol / HRP 通过 |
 
 ## 本机已收纳可执行文件
 

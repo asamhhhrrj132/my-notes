@@ -276,6 +276,66 @@
       "verification": "已实测 v3.13.3（官方 sha256 校验通过；age 双接收者加密→alice/bob 都能解、eve 解不开、密文无明文）；二进制入箱 bin/sops",
       "localPath": "bin/sops",
       "usageDoc": "tools/sops/USAGE.md"
+    },
+    {
+      "id": "ccxt",
+      "name": "ccxt",
+      "oneLiner": "币圈交易所统一 API：一套 Python 接口连 100+ 家交易所拉行情/下单",
+      "category": "Python 库 / 行情数据 SDK（币圈）",
+      "sourceUrl": "https://github.com/ccxt/ccxt",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v4.5.98（uv 临时 venv；OKX/Binance 实时 ticker + OHLCV 拉通，加载 105 家交易所）",
+      "localPath": null,
+      "usageDoc": "tools/ccxt/USAGE.md"
+    },
+    {
+      "id": "yfinance",
+      "name": "yfinance",
+      "oneLiner": "免 Key 拉美股/港股/A股行情：yf.download 一行返回 pandas 日线",
+      "category": "Python 库 / 股票行情数据",
+      "sourceUrl": "https://github.com/ranaroussi/yfinance",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v1.9.0（uv 临时 venv；AAPL 5 日 + 4 只美股 1 年日线 250 行下载成功）",
+      "localPath": null,
+      "usageDoc": "tools/yfinance/USAGE.md"
+    },
+    {
+      "id": "ta-lib",
+      "name": "TA-Lib",
+      "oneLiner": "经典技术指标库：talib.RSI/MACD/ATR 等 150+ 指标，0.8.x wheel 免编译",
+      "category": "Python 库 / 技术指标",
+      "sourceUrl": "https://github.com/TA-Lib/ta-lib-python",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v0.8.4（uv 临时 venv 直接装 wheel；BTC 日线 RSI14=41.80 / MACD hist=927.02 / ATR14=2895.1）",
+      "localPath": null,
+      "usageDoc": "tools/ta-lib/USAGE.md"
+    },
+    {
+      "id": "backtesting-py",
+      "name": "backtesting.py",
+      "oneLiner": "轻量策略回测框架：写一个 Strategy 子类，run() 出收益/回撤/胜率/Sharpe",
+      "category": "Python 库 / 策略回测",
+      "sourceUrl": "https://github.com/kernc/backtesting.py",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v0.6.6（Binance BTC 1000 日 SMA20/50：+30.93% vs 持有 -29.37%，11 笔，胜率 54.55%，最大回撤 -29.92%；需 FractionalBacktest）",
+      "localPath": null,
+      "usageDoc": "tools/backtesting-py/USAGE.md"
+    },
+    {
+      "id": "pyportfolioopt",
+      "name": "PyPortfolioOpt",
+      "oneLiner": "组合优化与风险管理：max_sharpe / min_volatility / HRP 权重与组合绩效",
+      "category": "Python 库 / 组合与风险管理",
+      "sourceUrl": "https://github.com/robertmartin8/PyPortfolioOpt",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v1.6.0（yfinance 4 只美股 1 年：max_sharpe AAPL 0.803/AMZN 0.197，Sharpe 1.005；min_vol/HRP 通过）",
+      "localPath": null,
+      "usageDoc": "tools/pyportfolioopt/USAGE.md"
     }
   ],
   "services": {
