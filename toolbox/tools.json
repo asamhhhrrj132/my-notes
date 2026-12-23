@@ -372,6 +372,66 @@
       "verification": "已实测 v1.4.4：中英文测试图识别「每日工具淘金2026」0.999 / 「RapidOCR works offline」0.971，CLI 与 Python API 均通",
       "localPath": null,
       "usageDoc": "tools/rapidocr/USAGE.md"
+    },
+    {
+      "id": "ruff",
+      "name": "Ruff",
+      "oneLiner": "Rust 写的 Python linter + formatter，ruff check --fix 修问题、ruff format 统一风格，一个顶替 flake8 + isort + black",
+      "category": "CLI / Python 代码质量",
+      "sourceUrl": "https://github.com/astral-sh/ruff",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v0.17.8：官方 sha256 校验通过；I001+F401 → --fix 自动修 → format → 复检 All checks passed；二进制入箱 bin/ruff",
+      "localPath": "bin/ruff",
+      "usageDoc": "tools/ruff/USAGE.md"
+    },
+    {
+      "id": "ast-grep",
+      "name": "ast-grep",
+      "oneLiner": "按语法树结构搜索/重写代码（console.log($$$ARGS) 这种模式），比正则更安全，可写 YAML 规则",
+      "category": "CLI / 代码结构搜索与重写",
+      "sourceUrl": "https://github.com/ast-grep/ast-grep",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v0.51.4：JS console.log 搜索+改写、YAML 规则 no-var 扫描+自动修复通过；二进制入箱 bin/ast-grep（sg 旧别名已弃用）",
+      "localPath": "bin/ast-grep",
+      "usageDoc": "tools/ast-grep/USAGE.md"
+    },
+    {
+      "id": "sqlite-utils",
+      "name": "sqlite-utils",
+      "oneLiner": "命令行把 CSV/JSON 灌进 SQLite 自动建表，用 SQL 查、开全文检索；也可当 Python 库",
+      "category": "CLI / 数据（SQLite）",
+      "sourceUrl": "https://github.com/simonw/sqlite-utils",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v4.4（uv tool install）：CSV→表→SQL 查询→FTS 搜索→JSON 追加全通过；v4 的 rows/query 默认输出 JSON，无 --json 选项",
+      "localPath": null,
+      "usageDoc": "tools/sqlite-utils/USAGE.md"
+    },
+    {
+      "id": "restic",
+      "name": "restic",
+      "oneLiner": "加密去重的增量备份：init→backup→check→restore→forget，支持本地目录与 20+ 远程后端",
+      "category": "CLI / 备份与恢复",
+      "sourceUrl": "https://github.com/restic/restic",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v0.20.0：官方 SHA256SUMS 校验通过；本地 repo backup/check/restore 后 sha256 一致，二次备份仅增 812B，错口令被拒；二进制入箱 bin/restic",
+      "localPath": "bin/restic",
+      "usageDoc": "tools/restic/USAGE.md"
+    },
+    {
+      "id": "just",
+      "name": "just",
+      "oneLiner": "把常用命令写成 justfile 配方，just 配方名 就跑；带参数/依赖/列表，语法比 Makefile 简单",
+      "category": "CLI / 任务运行（命令配方）",
+      "sourceUrl": "https://github.com/casey/just",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v1.60.0：官方 SHA256SUMS 校验通过；--list/带参/默认参数/依赖/--dry-run 通过；二进制入箱 bin/just",
+      "localPath": "bin/just",
+      "usageDoc": "tools/just/USAGE.md"
     }
   ],
   "services": {

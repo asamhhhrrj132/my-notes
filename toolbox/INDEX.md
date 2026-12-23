@@ -5,6 +5,7 @@
 > 2026-12-23 群任务「团队工具箱补新」补收 5 个团队协作向工具：croc / git-bug / MkDocs Material / pre-commit / SOPS。
 > 2026-12-23 群任务「补充交易量化类工具」补收 5 个量化交易方向工具：ccxt / yfinance / TA-Lib / backtesting.py / PyPortfolioOpt（均为 Python 库，走 uv 现装，不入 `bin/`）。
 > 2026-12-23 每日工具淘金（fire #2）收 3 个：fzf / auto-editor / RapidOCR。
+> 2026-12-23 群任务「再去外面找一批好用的工具」补收 5 个：ruff / ast-grep / sqlite-utils / restic / just。
 
 ## 收录总表
 
@@ -41,6 +42,11 @@
 | 2026-12-23 | [fzf](tools/fzf/USAGE.md) | 终端交互式模糊查找器，给任何列表套上即时过滤 TUI | CLI / 交互式查找 | 低 | 已实测 v0.76.0，二进制入箱 `bin/fzf` |
 | 2026-12-23 | [auto-editor](tools/auto-editor/USAGE.md) | 自动剪掉视频/音频里的静音段，纯本地免 Key（需 ffmpeg） | CLI / 音视频处理 | 中 | 已实测 v23.32.1：15s→10.4s；新版需 GLIBC 2.38，用纯 Python 旧版 |
 | 2026-12-23 | [RapidOCR](tools/rapidocr/USAGE.md) | 离线中英文 OCR，纯 pip 安装，不用装 tesseract | Python 库 / OCR 文字识别 | 低 | 已实测 v1.4.4：中英文识别 0.999 / 0.971 |
+| 2026-12-23 | [ruff](tools/ruff/USAGE.md) | 极快的 Python linter + formatter，`check --fix` 修问题、`format` 统一风格 | CLI / Python 代码质量 | 低 | 已实测 v0.17.8，I001/F401 自动修 + format 通过，二进制入箱 `bin/ruff` |
+| 2026-12-23 | [ast-grep](tools/ast-grep/USAGE.md) | 按语法树结构搜索/重写代码，可写 YAML 规则，比正则更安全 | CLI / 代码结构搜索与重写 | 中 | 已实测 v0.51.4，JS 搜索+改写、规则扫描+自动修复通过，二进制入箱 `bin/ast-grep` |
+| 2026-12-23 | [sqlite-utils](tools/sqlite-utils/USAGE.md) | 命令行把 CSV/JSON 灌进 SQLite（自动建表），SQL 查询 + 全文检索 | CLI / 数据（SQLite） | 低 | 已实测 v4.4，CSV→表→SQL→FTS→JSON 追加通过，uv tool 安装不入 bin |
+| 2026-12-23 | [restic](tools/restic/USAGE.md) | 加密去重的增量备份：init→backup→check→restore→forget | CLI / 备份与恢复 | 中 | 已实测 v0.20.0，本地 backup/restore sha256 一致，二次备份仅增 812B，二进制入箱 `bin/restic` |
+| 2026-12-23 | [just](tools/just/USAGE.md) | 把常用命令写成 justfile 配方，`just 配方名` 就跑 | CLI / 任务运行（命令配方） | 低 | 已实测 v1.60.0，--list/带参/依赖/--dry-run 通过，二进制入箱 `bin/just` |
 
 ## 本机已收纳可执行文件
 
@@ -66,6 +72,10 @@
 | `bin/git-bug` | 0.12.0 (linux amd64) | `ff243821d70445df0bbbcd77d99ef65108fc3d632659a95e79c640ac0db57994` |
 | `bin/sops` | 3.13.3 (linux amd64) | `e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b` |
 | `bin/fzf` | 0.76.0 (linux amd64) | `830645a0ca3a0fe445f3dd2aa9661be1e68e7e213622ba24d41915c52716978b` |
+| `bin/ruff` | 0.17.8 (linux x86_64) | `fb2f2e382a5a9d4fa90bd76e9f7170a035f36a7ca69e2c63c6f1b137196d423b` |
+| `bin/ast-grep` | 0.51.4 (linux x86_64) | `5ceda19837666c23f196d802402e17d13ce5b1bc9af3a9fb0d6e5cb8f96568b4` |
+| `bin/restic` | 0.20.0 (linux amd64) | `c109579d3a1a4d26094bef5400ac5645fceb1043414c05f51b8fb48272001c72` |
+| `bin/just` | 1.60.0 (linux x86_64 musl) | `ac08ccfbe85ec5098c9b0c2e303755993ceae1e869430728a4ac78c1170f32da` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 
