@@ -2,6 +2,7 @@
 
 > 每日工具淘金收纳的产物。每个工具一篇 USAGE.md，拿来就能上手。
 > 由定时任务「每日工具淘金（外面找好用工具并收纳）」(id: 3b8b36ca-5c88-47bd-b182-ff9658d77022) 每天 17:52（Asia/Shanghai）更新。
+> 2026-12-23 群任务「团队工具箱补新」补收 5 个团队协作向工具：croc / git-bug / MkDocs Material / pre-commit / SOPS。
 
 ## 收录总表
 
@@ -25,6 +26,11 @@
 | 2026-12-23 | [Miller (mlr)](tools/miller/USAGE.md) | CSV/JSON/TSV 的瑞士军刀，统计过滤格式转换 | CLI / 表格数据处理 | 低 | 已实测 v6.25.0，二进制入箱 `bin/mlr` |
 | 2026-12-23 | [ShellCheck](tools/shellcheck/USAGE.md) | 静态分析 shell 脚本，运行前挑错并给改法 | CLI / 脚本质量 | 低 | 已实测 v0.12.0，二进制入箱 `bin/shellcheck` |
 | 2026-12-23 | [sd](tools/sd/USAGE.md) | 直观的文本查找替换，sed 替代品 | CLI / 文本处理 | 低 | 已实测 v1.1.0，二进制入箱 `bin/sd` |
+| 2026-12-23 | [croc](tools/croc/USAGE.md) | 一句话口令两台电脑直传文件/文件夹，端到端加密免账号 | CLI / 团队文件传输 | 低 | 已实测 v11.7.5，本地 relay 传 2 文件 sha256 一致，二进制入箱 `bin/croc` |
+| 2026-12-23 | [git-bug](tools/git-bug/USAGE.md) | 把 issue/任务跟踪塞进 git 仓库，push/pull 即团队同步 | CLI / 团队任务与缺陷跟踪 | 低 | 已实测 v0.12.0，建 bug→评论→关闭 + 两 clone push/pull 互通，二进制入箱 `bin/git-bug` |
+| 2026-12-23 | [MkDocs Material](tools/mkdocs-material/USAGE.md) | 用 Markdown 搭团队文档站/知识库，带全文搜索 | 文档协作 / 知识库 | 低 | 已实测 mkdocs-material 9.8.3（uv venv），`mkdocs build --strict` 通过 |
+| 2026-12-23 | [pre-commit](tools/pre-commit/USAGE.md) | 全队共用一套提交前检查（.pre-commit-config.yaml） | CLI / 团队代码质量门禁 | 低 | 已实测 v4.7.0，自动修 trailing-whitespace/EOF 后二跑通过 |
+| 2026-12-23 | [SOPS](tools/sops/USAGE.md) | 团队共享加密配置：age 公钥名单加密，密文可进 git | CLI / 团队密钥管理 | 中 | 已实测 v3.13.3，age 双接收者加解密通过、第三人解不开，二进制入箱 `bin/sops` |
 
 ## 本机已收纳可执行文件
 
@@ -46,6 +52,9 @@
 | `bin/mlr` | 6.25.0 (linux amd64) | `75a8c12c035d869ee0450e0e5571eabe5a41392144fd24beb977c4f9f24a91e0` |
 | `bin/shellcheck` | 0.12.0 (linux x86_64) | `2e1c33d3178d2638978618a20bdb9d0dc099899d2570d91a6f5cc37224aece46` |
 | `bin/sd` | 1.1.0 (linux x86_64 musl) | `302e73682783eeeaee5d8be154d1bb9eb855f562f1537f3a77cfe58d2838a29e` |
+| `bin/croc` | 11.7.5 (linux x86_64) | `08ec10ee91f7b5687af598bfc8b0cbeffd838bc11b329631a53a6f8fe3b0c02b` |
+| `bin/git-bug` | 0.12.0 (linux amd64) | `ff243821d70445df0bbbcd77d99ef65108fc3d632659a95e79c640ac0db57994` |
+| `bin/sops` | 3.13.3 (linux amd64) | `e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b` |
 
 校验和清单：`bin/checksums.sha256`（`toolbox-health-check` 技能会用它做体检）。
 

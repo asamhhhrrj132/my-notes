@@ -216,6 +216,66 @@
       "verification": "已实测 v1.1.0，二进制入箱 bin/sd",
       "localPath": "bin/sd",
       "usageDoc": "tools/sd/USAGE.md"
+    },
+    {
+      "id": "croc",
+      "name": "croc",
+      "oneLiner": "一句话口令两台电脑直传文件/文件夹，端到端加密、免账号",
+      "category": "CLI / 团队文件传输",
+      "sourceUrl": "https://github.com/schollz/croc",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v11.7.5（官方 sha256 校验通过；本地 relay 传 2 个文件，接收端 sha256 一致）；二进制入箱 bin/croc",
+      "localPath": "bin/croc",
+      "usageDoc": "tools/croc/USAGE.md"
+    },
+    {
+      "id": "git-bug",
+      "name": "git-bug",
+      "oneLiner": "把 issue/任务跟踪塞进 git 仓库，git-bug push/pull 就是团队同步",
+      "category": "CLI / 团队任务与缺陷跟踪",
+      "sourceUrl": "https://github.com/git-bug/git-bug",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v0.12.0（建 bug→评论→关闭；两个 clone 经 bare remote push/pull 互通）；二进制入箱 bin/git-bug",
+      "localPath": "bin/git-bug",
+      "usageDoc": "tools/git-bug/USAGE.md"
+    },
+    {
+      "id": "mkdocs-material",
+      "name": "MkDocs Material",
+      "oneLiner": "用 Markdown 搭团队文档站/知识库，一条 mkdocs build 出带搜索的静态站",
+      "category": "文档协作 / 知识库",
+      "sourceUrl": "https://github.com/squidfunk/mkdocs-material",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 mkdocs 1.6.1 + mkdocs-material 9.8.3（uv venv 安装；示例站 build --strict 通过，search_index.json 3 条；serve 200）",
+      "localPath": null,
+      "usageDoc": "tools/mkdocs-material/USAGE.md"
+    },
+    {
+      "id": "pre-commit",
+      "name": "pre-commit",
+      "oneLiner": "全队共用一套提交前检查：.pre-commit-config.yaml 进仓库，git commit 前自动跑",
+      "category": "CLI / 团队代码质量门禁",
+      "sourceUrl": "https://github.com/pre-commit/pre-commit",
+      "dateAdded": "2026-12-23",
+      "difficulty": "低",
+      "verification": "已实测 v4.7.0（uv venv 安装；trailing-whitespace / end-of-file-fixer 自动修复后二跑通过；pre-commit install 写入 .git/hooks）",
+      "localPath": null,
+      "usageDoc": "tools/pre-commit/USAGE.md"
+    },
+    {
+      "id": "sops",
+      "name": "SOPS",
+      "oneLiner": "团队共享加密配置：按 age 公钥名单加密，密文可以放心进 git",
+      "category": "CLI / 团队密钥管理",
+      "sourceUrl": "https://github.com/getsops/sops",
+      "dateAdded": "2026-12-23",
+      "difficulty": "中",
+      "verification": "已实测 v3.13.3（官方 sha256 校验通过；age 双接收者加密→alice/bob 都能解、eve 解不开、密文无明文）；二进制入箱 bin/sops",
+      "localPath": "bin/sops",
+      "usageDoc": "tools/sops/USAGE.md"
     }
   ],
   "services": {
