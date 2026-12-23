@@ -94,16 +94,29 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("q", help="商品名 或 商品链接")
     ap.add_argument("--tb", action="store_true", help="查淘宝/天猫")
+    ap.add_argument("--all", action="store_true", help="京东+淘宝/天猫 一起查")
     ap.add_argument("--top", type=int, default=6)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
-    rows = search(a.q, a.tb)
-    if a.json:
-        print(json.dumps(rows[:a.top], ensure_ascii=False, indent=1))
-    elif not rows:
-        print("没查到结果（可能该商品未被收录，或链接格式不支持）。")
-    else:
-        print(card(a.q, rows, a.top, a.tb))
+    targets = [("京东", False), ("淘宝/天猫", True)] if a.all else [("淘宝/天猫" if a.tb else "京东", a.tb)]
+    got = False
+    for label, tb in targets:
+        try:
+            rows = search(a.q, tb)
+        except Exception as e:
+            print(f"「{a.q}」{label} 查询失败：{e}")
+            continue
+        if not rows:
+            print(f"「{a.q}」{label} 没查到结果。")
+            continue
+        got = True
+        if a.json:
+            print(json.dumps(rows[:a.top], ensure_ascii=False, indent=1))
+        else:
+            print(card(a.q, rows, a.top, tb))
+            print()
+    if not got and not a.json:
+        print("两个渠道都没查到（可能商品未被收录，或链接格式不支持）。")
 
 
 if __name__ == "__main__":
