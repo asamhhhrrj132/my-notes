@@ -109,7 +109,7 @@ def main():
             lines.append(f"- [{it['src']}] {it['title']} {hot}（失衡分 {gs}）{tag}")
     qs = recent_questions()
     if qs:
-        lines.append("\n## 客户/主人真问过的（近30天）")
+        lines.append("\n## 你问过或转来的（近30天）")
         lines.append("、".join(f"{w}×{n}" for w, n in qs))
     if errs:
         lines.append("\n抓取失败：" + "；".join(errs))
